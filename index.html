@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tibet Snow · Bharosa Har Daur Ka</title>
+<meta name="description" content="Tibet Snow, Pakistan's trusted cream since 1956. A brand revival concept.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&family=Roboto+Condensed:wght@700;800&family=Cabin:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 100 96"><path d="M50 4c2.6 0 4.2 2 5.3 4.5l10.3 21.4 23.4 3.3c5.6.8 7.6 5.6 3.6 9.6L75.3 59.4l4 23.3c1 5.6-3.4 8.7-8.4 6.1L50 77.7 29.1 88.8c-5 2.6-9.4-.5-8.4-6.1l4-23.3L7.4 42.8c-4-4-2-8.8 3.6-9.6l23.4-3.3L44.7 8.5C45.8 6 47.4 4 50 4z"/></symbol>
+    <symbol id="sparkle" viewBox="0 0 100 100"><path d="M50 0c3 26 14 41 50 50-36 9-47 24-50 50-3-26-14-41-50-50C36 41 47 26 50 0z"/></symbol>
+    <symbol id="ico-jar" viewBox="0 0 64 64"><path d="M20 8h24a3 3 0 0 1 3 3v3a3 3 0 0 1-3 3H20a3 3 0 0 1-3-3v-3a3 3 0 0 1 3-3zm-1 12h26c2.8 0 5 2.2 5 5v26c0 3.3-2.7 6-6 6H20c-3.3 0-6-2.7-6-6V25c0-2.8 2.2-5 5-5z"/></symbol>
+    <symbol id="ico-dollop" viewBox="0 0 64 64"><path d="M34 14c-1 5 4 7 7 10 3 3 2 7-1 8 6 0 13 3 15 8 2 6-6 10-23 10S7 46 9 40c2-5 9-8 15-8-4-1-5-5-2-8s9-6 12-10z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Tibet Snow home"><img src="assets/logo.png" alt="Tibet Snow"></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#story">Story</a>
+    <a href="#legacy">Since 1956</a>
+    <a href="#box">The box</a>
+    <a href="#jar">In the jar</a>
+    <a href="#generations">Generations</a>
+  </nav>
+  <span class="nav-urdu" lang="ur" dir="rtl">تبت سنو</span>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <svg class="hero-rings" viewBox="0 0 800 800" aria-hidden="true">
+    <circle cx="400" cy="400" r="390"/><circle cx="400" cy="400" r="310"/><circle cx="400" cy="400" r="230"/>
+  </svg>
+  <div class="hero-sun" aria-hidden="true"></div>
+  <svg class="hero-hill" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
+    <path class="hill-fill" d="M0 520C210 330 560 225 1000 190V520Z"/>
+    <path class="hill-line" d="M150 520C360 360 680 270 1000 240"/>
+  </svg>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+  <div class="hero-stars" aria-hidden="true">
+    <svg class="hs hs1"><use href="#sparkle"/></svg>
+    <svg class="hs hs2"><use href="#sparkle"/></svg>
+    <svg class="hs hs3"><use href="#sparkle"/></svg>
+  </div>
+
+  <div class="hero-copy">
+    <p class="hero-kicker"><span>Est. 1956</span><span class="dot"></span><span>Kohinoor Chemical Co., Karachi</span></p>
+    <h1 class="hero-logo"><img src="assets/logo.png" alt="Tibet Snow" width="1463" height="717"></h1>
+    <p class="hero-tag">Bharosa har daur ka</p>
+    <p class="hero-sub">Pakistan's trusted cream, loved for generations.</p>
+  </div>
+
+  <img class="hero-mountain" src="assets/mountain-indigo.png" alt="" aria-hidden="true">
+  <img class="hero-trees" src="assets/trees-lime.png" alt="" aria-hidden="true">
+
+  <a href="#story" class="scroll-cue"><span>Scroll</span><i></i></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Bharosa har daur ka</span><svg><use href="#star"/></svg>
+    <span class="ur" lang="ur">بھروسہ ہر دور کا</span><svg><use href="#star"/></svg>
+    <span>Trust, in every era</span><svg><use href="#star"/></svg>
+    <span>Since 1956</span><svg><use href="#star"/></svg>
+    <span>Bharosa har daur ka</span><svg><use href="#star"/></svg>
+    <span class="ur" lang="ur">بھروسہ ہر دور کا</span><svg><use href="#star"/></svg>
+    <span>Trust, in every era</span><svg><use href="#star"/></svg>
+    <span>Since 1956</span><svg><use href="#star"/></svg>
+  </div>
+</div>
+
+<!-- ============ STORY ============ -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="story-text">
+      <p class="label">The brand</p>
+      <h2 class="fill-text">Rooted in heritage, trust and familiarity, Tibet Snow has sat on Pakistani dressing tables for generations.</h2>
+      <p class="body-lg" data-reveal>Known for its signature perfumed cream, it became an everyday ritual: a fragrance you'd recognise anywhere, and a jar handed down from mothers to daughters.</p>
+      <blockquote class="jingle" data-reveal>
+        <span>Aisa asar dikhaye,</span>
+        <span>ke waqt bhi dhoka khaye!</span>
+      </blockquote>
+    </div>
+    <div class="story-visual">
+      <div class="gold-disc" data-speed="-0.06"></div>
+      <figure class="photo-frame" data-speed="0.05">
+        <img src="assets/jar-lid.jpg" alt="Vintage Tibet Snow jar with its embossed lid">
+      </figure>
+      <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs>
+        <circle cx="100" cy="100" r="98"/>
+        <text><textPath href="#circ">BEAUTY CREAM OF THE EAST · SINCE 1956 ·</textPath></text>
+        <use href="#star" x="78" y="78" width="44" height="44"/>
+      </svg>
+      <svg class="st st1" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="st st2" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="st st3" aria-hidden="true"><use href="#star"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEGACY (horizontal) ============ -->
+<section class="legacy" id="legacy">
+  <div class="legacy-progress" aria-hidden="true">
+    <span style="--c:var(--red)"></span><span style="--c:var(--lime)"></span><span style="--c:var(--cream)"></span><span style="--c:var(--gold)"></span>
+    <i class="legacy-bar"></i>
+  </div>
+  <div class="legacy-track">
+    <article class="panel panel-intro">
+      <p class="label label-gold">Since 1956</p>
+      <h2>A legacy<br>you can<br><em>smell.</em></h2>
+      <p class="body-lg">Seventy years of print ads, film stars, air hostesses and Urdu calligraphy. Keep scrolling.</p>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+
+    <article class="panel">
+      <span class="year-bg" aria-hidden="true">1956</span>
+      <figure class="ad ad-tilt-l"><img src="assets/ad-magazine.jpg" alt="1950s magazine advertisement for Tibet Snow with Urdu copy"></figure>
+      <div class="panel-copy">
+        <p class="year" style="color:var(--red)">1956</p>
+        <h3>The beginning</h3>
+        <p>Kohinoor Chemical Co. launches a perfumed cream in Karachi and calls it, without blinking, the <q>Beauty Cream of the East.</q></p>
+      </div>
+    </article>
+
+    <article class="panel panel-wide">
+      <span class="year-bg" aria-hidden="true">1960s</span>
+      <div class="ad-stack">
+        <figure class="ad ad-a"><img src="assets/ad-colour.jpg" alt="Illustrated colour advertisement of a woman holding a Tibet Snow jar"></figure>
+        <figure class="ad ad-b"><img src="assets/ad-newspaper.jpg" alt="Newspaper testimonial: I use Tibet Snow, says a P.I.A. air hostess"></figure>
+        <figure class="ad ad-c"><img src="assets/ad-urdu.jpg" alt="Urdu calligraphic advertisement for Tibet Snow"></figure>
+      </div>
+      <div class="panel-copy">
+        <p class="year" style="color:var(--lime)">1960s</p>
+        <h3>The golden era</h3>
+        <p>Illustrated women, Urdu lettering and a testimonial tone. Tibet Snow becomes the cream every household knows by smell alone.</p>
+      </div>
+    </article>
+
+    <article class="panel">
+      <span class="year-bg" aria-hidden="true">2010</span>
+      <figure class="ad ad-photo"><img src="assets/box-jar.jpg" alt="The Tibet Snow jar beside its lady-portrait box"></figure>
+      <div class="panel-copy">
+        <p class="year" style="color:var(--cream)">2010</p>
+        <h3>A new chapter</h3>
+        <p>A first attempt to refresh the identity. The jar stays, the lady stays, the mountains stay.</p>
+      </div>
+    </article>
+
+    <article class="panel">
+      <span class="year-bg" aria-hidden="true">Now</span>
+      <figure class="ad ad-photo ad-tilt-r"><img src="assets/jar.jpg" alt="Tibet Snow jar with its mountain label"></figure>
+      <div class="panel-copy">
+        <p class="year" style="color:var(--gold)">Today</p>
+        <h3>Old roots, fresh identity</h3>
+        <p>Still on the shelf, still trusted, but quieter than it deserves. 63% of people we asked recognise it. Only 14% still use it. So we gave it a voice again.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ IDENTITY ============ -->
+<section class="identity" id="identity">
+  <div class="wrap">
+    <div class="identity-head">
+      <p class="label label-gold">The new look</p>
+      <h2 class="split-in">Same name.<br>Sharper voice.</h2>
+      <p class="body-lg" data-reveal>Drag across to see the wordmark your grandmother knew become the one her granddaughter will.</p>
+    </div>
+
+    <div class="compare" id="compare" data-reveal>
+      <div class="compare-pane compare-old">
+        <img src="assets/logo-old.png" alt="The original Tibet Snow wordmark">
+        <span class="compare-tag">Before</span>
+      </div>
+      <div class="compare-pane compare-new">
+        <img src="assets/logo.png" alt="The redesigned Tibet Snow wordmark">
+        <span class="compare-tag tag-gold">After</span>
+      </div>
+      <button class="compare-handle" aria-label="Drag to compare old and new logo"><span>‹ ›</span></button>
+    </div>
+
+    <ol class="anatomy">
+      <li><b>01</b><h3>Diamond dots</h3><p>Two diamonds echo the nuqta of Urdu lettering.</p></li>
+      <li><b>02</b><h3>Sweeping swash</h3><p>The T's arm flows like a calligraphic stroke.</p></li>
+      <li><b>03</b><h3>Slab letters</h3><p>Bold, sturdy forms that feel dependable.</p></li>
+      <li><b>04</b><h3>Script "snow"</h3><p>A hand-lettered note tucked over the e.</p></li>
+      <li><b>05</b><h3>Gold outline</h3><p>A warm edge that lifts the red on any ground.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ BOX ============ -->
+<section class="boxsec" id="box">
+  <div class="box-stage">
+    <div class="box-copy">
+      <p class="label">The heritage box, reimagined</p>
+      <div class="box-steps">
+        <div class="box-step is-on">
+          <span class="step-n">1 / 4</span>
+          <h2>The lady, as a badge.</h2>
+          <p>The illustrated profile that became the brand's face, redrawn inside a golden sun on a navy front panel.</p>
+        </div>
+        <div class="box-step">
+          <span class="step-n">2 / 4</span>
+          <h2>Here's what it does.</h2>
+          <p>Ingredients, benefits and use, plainly set in lime. No confusing claims, nothing hidden.</p>
+        </div>
+        <div class="box-step">
+          <span class="step-n">3 / 4</span>
+          <h2>The mountains wrap around.</h2>
+          <p>The palace and snow peaks from the original jar label, now the whole back of the box.</p>
+        </div>
+        <div class="box-step">
+          <span class="step-n">4 / 4</span>
+          <h2>Benefits, in Urdu.</h2>
+          <p>For the people who have trusted it longest, read the way they read it first.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box-scene">
+      <div class="box-glow" aria-hidden="true"></div>
+      <div class="box3d" id="box3d">
+        <div class="face f-front"><img src="assets/box-front.jpg" alt="Box front: the lady portrait and Tibet Snow logo"></div>
+        <div class="face f-right"><img src="assets/box-right.jpg" alt="Box side: ingredients and usage"></div>
+        <div class="face f-back"><img src="assets/box-back.jpg" alt="Box back: logo with mountains and palace scene"></div>
+        <div class="face f-left"><img src="assets/box-left.jpg" alt="Box side: benefits listed in Urdu"></div>
+        <div class="face f-top"><img src="assets/box-top.jpg" alt=""></div>
+        <div class="face f-bottom"><img src="assets/box-bottom.jpg" alt=""></div>
+      </div>
+      <div class="box-shadow" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JAR ============ -->
+<section class="jar" id="jar">
+  <div class="wrap">
+    <div class="jar-grid">
+      <div class="jar-copy">
+        <p class="label">What's in the jar</p>
+        <h2 class="split-in">The cream you know, in words you understand.</h2>
+        <ul class="ingredients">
+          <li>Water</li><li>Palmitic &amp; stearic acid</li><li>Perfume</li><li>Potassium stearate</li><li>Cetyl alcohol</li><li>Methyl paraben</li>
+        </ul>
+        <p class="jar-note" data-reveal>An exquisitely perfumed skin cream that leaves skin velvety and soft, and guards it against roughness and chapping from heat or cold. <strong>An ideal after shaving, and a perfect powder base.</strong></p>
+        <dl class="facts">
+          <div><dt><span class="count" data-to="60">60</span> ml</dt><dd>in every jar</dd></div>
+          <div><dt><span class="count" data-to="2">2</span> yrs</dt><dd>use within</dd></div>
+          <div><dt><span class="count" data-to="1956">1956</span></dt><dd>made in Pakistan since</dd></div>
+        </dl>
+      </div>
+      <div class="jar-visual">
+        <div class="jar-disc" aria-hidden="true"></div>
+        <figure class="photo-frame jar-photo"><img src="assets/jar.jpg" alt="Tibet Snow jar"></figure>
+        <svg class="sp sp1" aria-hidden="true"><use href="#sparkle"/></svg>
+        <svg class="sp sp2" aria-hidden="true"><use href="#sparkle"/></svg>
+      </div>
+    </div>
+
+    <div class="values">
+      <article class="value v-red"><b>01</b><h3>Trust</h3><p>Earned over decades, never taken for granted.</p><small>The cream's familiar character, kept consistent.</small></article>
+      <article class="value v-navy"><b>02</b><h3>Honesty</h3><p>We say only what we can stand behind.</p><small>Plain product information, safety and testing shared openly.</small></article>
+      <article class="value v-gold"><b>03</b><h3>Heritage</h3><p>Respect for the memories people carry.</p><small>The name, mountains, gold box and Urdu kept as living cues.</small></article>
+      <article class="value v-cream"><b>04</b><h3>Signature fragrance</h3><p>A smell that feels like home.</p><small>The fragrance families have loved for generations, untouched.</small></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GENERATIONS ============ -->
+<section class="gens" id="generations">
+  <svg class="gens-waves" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
+    <path class="w-lime" d="M-20 260C160 330 300 500 620 548S1200 600 1460 515"/>
+    <path class="w-gold" d="M-20 330C130 400 250 540 520 596"/>
+    <path class="w-gold2" d="M880 612C1080 594 1300 560 1460 465"/>
+  </svg>
+  <div class="gens-stage">
+    <div class="gens-portrait">
+      <img src="assets/lady.png" alt="Illustrated portrait of the Tibet Snow lady in profile">
+    </div>
+    <div class="gens-copy">
+      <p class="label label-gold">Bharosa har daur ka</p>
+      <h2 class="split-in">One fragrance.<br>Three generations.</h2>
+      <p class="body-lg">From grandmother to mother to daughter, the same familiar scent connects them, and makes new memories each time the lid comes off.</p>
+      <ol class="gen-steps">
+        <li><span class="gi"><svg><use href="#ico-jar"/></svg></span><div><h3>Nani</h3><p>Bought the first jar.</p></div></li>
+        <li><span class="gi"><svg><use href="#ico-dollop"/></svg></span><div><h3>Ammi</h3><p>Rubbed it on your cheeks every winter.</p></div></li>
+        <li><span class="gi"><svg><use href="#sparkle"/></svg></span><div><h3>You</h3><p>Open it and you're nine years old again.</p></div></li>
+      </ol>
+      <i class="gen-line" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOICES ============ -->
+<section class="voices" id="voices">
+  <div class="wrap">
+    <div class="voices-head">
+      <p class="label">In their own words</p>
+      <h2 class="split-in">Ask anyone's mother.</h2>
+    </div>
+    <div class="bubbles">
+      <figure class="bubble b-red" data-speed="-0.02"><blockquote>The whole family loves Tibet. We have been using it for years.</blockquote><figcaption>Female, 52</figcaption></figure>
+      <figure class="bubble b-navy tail-r" data-speed="-0.04"><blockquote>I love its pleasant smell and the softness it gives my skin.</blockquote><figcaption>Female, 54</figcaption></figure>
+      <figure class="bubble b-navy" data-speed="0.04"><blockquote>I have used Tibet since childhood. It reminds me of the old days.</blockquote><figcaption>Female, 50</figcaption></figure>
+      <figure class="bubble b-red tail-r" data-speed="0"><blockquote>I like its cooling feeling, especially during winter.</blockquote><figcaption>Male, 48</figcaption></figure>
+    </div>
+    <p class="voices-foot" data-reveal>From 17 interviews and 80 survey responses across Pakistani cities and small towns.</p>
+  </div>
+</section>
+
+<!-- ============ CAMPAIGN ============ -->
+<section class="campaign" id="campaign">
+  <div class="hashtag" aria-hidden="true"><span>#BharosaHarDaurKa</span></div>
+  <div class="wrap">
+    <div class="campaign-head">
+      <h2 class="split-in">Coming to your feed.</h2>
+      <p class="body-lg" data-reveal>Six weeks of short films, family stories and creators passing the jar along, on Instagram, TikTok, Facebook and YouTube.</p>
+    </div>
+    <div class="posts">
+      <article class="post p-navy">
+        <img class="post-logo" src="assets/logo.png" alt="">
+        <div class="post-img"><img src="assets/photo-woman.jpg" alt="Woman holding a jar of cream"></div>
+        <p>Soft care, just like home.</p>
+        <footer><span><svg><use href="#sparkle"/></svg><svg><use href="#sparkle"/></svg></span>#BharosaHarDaurKa</footer>
+      </article>
+      <article class="post p-cream">
+        <img class="post-logo" src="assets/logo.png" alt="">
+        <div class="post-img"><img src="assets/photo-hands.jpg" alt="Hands holding an open jar of cream"></div>
+        <p>Here's what it does.</p>
+        <footer><span><svg><use href="#sparkle"/></svg><svg><use href="#sparkle"/></svg></span>#BharosaHarDaurKa</footer>
+      </article>
+      <article class="post p-lime">
+        <img class="post-logo" src="assets/logo.png" alt="">
+        <div class="post-img"><img src="assets/photo-face.jpg" alt="Woman applying cream to her cheek"></div>
+        <p>One fragrance. Three generations.</p>
+        <footer><span><svg><use href="#sparkle"/></svg><svg><use href="#sparkle"/></svg></span>#BharosaHarDaurKa</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap foot-top">
+    <div>
+      <p class="foot-big">Bharosa<br>har daur ka.</p>
+      <p class="foot-ur" lang="ur" dir="rtl">بھروسہ ہر دور کا</p>
+    </div>
+    <figure class="foot-palace"><img src="assets/palace.jpg" alt="Illustration of a palace beneath snow mountains, from the Tibet Snow label"></figure>
+  </div>
+  <div class="wrap foot-cols">
+    <div><h4>Tibet Snow</h4><p>Perfumed skin cream, 60 ml.<br>Made in Pakistan since 1956.</p></div>
+    <div><h4>Kohinoor Chemical Co. (Pvt) Ltd.</h4><p>Karachi, Pakistan</p></div>
+    <div><h4>Explore</h4><p><a href="#legacy">Since 1956</a><br><a href="#box">The box</a><br><a href="#jar">In the jar</a></p></div>
+  </div>
+  <div class="foot-land" aria-hidden="true">
+    <img class="fl-trees" src="assets/trees-green.png" alt="">
+    <img class="fl-mtn" src="assets/mountain-indigo.png" alt="">
+  </div>
+  <div class="foot-credit">
+    <p>Brand revival concept by Maryam Javed · Communication Design III</p>
+    <p>A student project. Not an official Tibet Snow or Kohinoor Chemical Co. website.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
