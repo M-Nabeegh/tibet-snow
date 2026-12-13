@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Tibet Snow · Checkout</title>
+<meta name="description" content="Order Tibet Snow (concept demo, no real orders).">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&family=Roboto+Condensed:wght@700;800&family=Cabin:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-order">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 100 96"><path d="M50 4c2.6 0 4.2 2 5.3 4.5l10.3 21.4 23.4 3.3c5.6.8 7.6 5.6 3.6 9.6L75.3 59.4l4 23.3c1 5.6-3.4 8.7-8.4 6.1L50 77.7 29.1 88.8c-5 2.6-9.4-.5-8.4-6.1l4-23.3L7.4 42.8c-4-4-2-8.8 3.6-9.6l23.4-3.3L44.7 8.5C45.8 6 47.4 4 50 4z"/></symbol>
+    <symbol id="sparkle" viewBox="0 0 100 100"><path d="M50 0c3 26 14 41 50 50-36 9-47 24-50 50-3-26-14-41-50-50C36 41 47 26 50 0z"/></symbol>
+    <symbol id="ico-jar" viewBox="0 0 64 64"><path d="M20 8h24a3 3 0 0 1 3 3v3a3 3 0 0 1-3 3H20a3 3 0 0 1-3-3v-3a3 3 0 0 1 3-3zm-1 12h26c2.8 0 5 2.2 5 5v26c0 3.3-2.7 6-6 6H20c-3.3 0-6-2.7-6-6V25c0-2.8 2.2-5 5-5z"/></symbol>
+    <symbol id="ico-dollop" viewBox="0 0 64 64"><path d="M34 14c-1 5 4 7 7 10 3 3 2 7-1 8 6 0 13 3 15 8 2 6-6 10-23 10S7 46 9 40c2-5 9-8 15-8-4-1-5-5-2-8s9-6 12-10z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <a href="index.html" class="nav-logo" aria-label="Tibet Snow home"><img src="assets/logo.png" alt="Tibet Snow"></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="product.html">The cream</a>
+    <a href="index.html#story">Our story</a>
+    <a href="index.html#legacy">Since 1956</a>
+    <a href="index.html#box">The box</a>
+  </nav>
+  <div class="nav-actions">
+    <a href="order.html" class="btn-order">Order now</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="mb-lines" aria-hidden="true"><i></i><i></i></span><span class="mb-label">Menu</span></button>
+  </div>
+</header>
+
+<main class="page-order">
+
+<section class="o-hero">
+  <div class="wrap o-hero-inner">
+    <div>
+      <p class="label label-gold">Checkout</p>
+      <h1 class="o-title split-in">Order now.</h1>
+    </div>
+    <p class="o-ur" lang="ur" dir="rtl">آرڈر کریں</p>
+  </div>
+  <img class="o-mtn" src="assets/mountain-indigo.png" alt="" aria-hidden="true">
+</section>
+
+<div class="demo-note" role="note">
+  <svg aria-hidden="true"><use href="#sparkle"/></svg>
+  <p><strong>Concept demo.</strong> No real order is placed and no payment is taken. Nothing you type here is saved or sent anywhere.</p>
+</div>
+
+<section class="o-main">
+  <div class="wrap o-grid">
+
+    <form class="o-form" id="orderForm" novalidate autocomplete="on">
+      <!-- 1 pack -->
+      <fieldset class="o-card">
+        <legend><span class="o-step">1</span> Choose your pack</legend>
+        <div class="pack-options">
+          <label class="pack-opt">
+            <input type="radio" name="pack" value="single" data-price="230" data-label="Single jar">
+            <span class="po-vis"><img src="assets/box-front.jpg" alt=""></span>
+            <span class="po-txt"><b>Single jar</b><small>1 × 60 ml</small></span>
+            <span class="po-price">Rs. 230</span>
+          </label>
+          <label class="pack-opt">
+            <input type="radio" name="pack" value="pair" data-price="440" data-label="The pair">
+            <span class="po-vis two"><img src="assets/box-front.jpg" alt=""><img src="assets/box-front.jpg" alt=""></span>
+            <span class="po-txt"><b>The pair</b><small>2 × 60 ml</small></span>
+            <span class="po-price">Rs. 440</span>
+          </label>
+          <label class="pack-opt">
+            <input type="radio" name="pack" value="three" data-price="640" data-label="Three generations">
+            <span class="po-vis three"><img src="assets/box-front.jpg" alt=""><img src="assets/box-front.jpg" alt=""><img src="assets/box-front.jpg" alt=""></span>
+            <span class="po-txt"><b>Three generations</b><small>3 × 60 ml · for nani, ammi and you</small></span>
+            <span class="po-price">Rs. 640</span>
+          </label>
+        </div>
+        <div class="qty-row">
+          <span>How many?</span>
+          <div class="qty">
+            <button type="button" class="qty-btn" data-d="-1" aria-label="One less">−</button>
+            <output id="qty" aria-live="polite">1</output>
+            <button type="button" class="qty-btn" data-d="1" aria-label="One more">+</button>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- 2 delivery -->
+      <fieldset class="o-card">
+        <legend><span class="o-step">2</span> Where should it go?</legend>
+        <div class="field-grid">
+          <div class="field">
+            <label for="fName">Full name</label>
+            <input id="fName" type="text" autocomplete="name" required placeholder="Ayesha Khan">
+            <small class="err">Please write your name.</small>
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone</label>
+            <input id="fPhone" type="tel" autocomplete="tel" required placeholder="0300-1234567" inputmode="tel">
+            <small class="err">Use a Pakistani mobile number, like 0300-1234567.</small>
+          </div>
+          <div class="field">
+            <label for="fCity">City</label>
+            <select id="fCity" required>
+              <option value="">Choose a city</option>
+              <option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option>
+              <option>Faisalabad</option><option>Multan</option><option>Peshawar</option><option>Quetta</option>
+              <option>Hyderabad</option><option>Sialkot</option><option>Gujranwala</option><option>Other</option>
+            </select>
+            <small class="err">Please pick a city.</small>
+          </div>
+          <div class="field field-wide">
+            <label for="fAddr">Address</label>
+            <textarea id="fAddr" rows="3" autocomplete="street-address" required placeholder="House, street, area"></textarea>
+            <small class="err">Please write the delivery address.</small>
+          </div>
+          <div class="field field-wide">
+            <label for="fNote">Note for the rider <em>(optional)</em></label>
+            <input id="fNote" type="text" placeholder="Call before coming, gate is green">
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- 3 payment -->
+      <fieldset class="o-card">
+        <legend><span class="o-step">3</span> How will you pay?</legend>
+        <div class="pay-opt is-on">
+          <span class="pay-radio" aria-hidden="true"></span>
+          <div><b>Cash on delivery</b><small>Pay the rider when your jar arrives.</small></div>
+          <span class="pay-badge">Rs.</span>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn btn-red btn-block o-submit-mobile">Place order · <span class="js-total">Rs. 380</span></button>
+    </form>
+
+    <aside class="o-summary" aria-label="Order summary">
+      <div class="sum-card">
+        <div class="sum-head">
+          <img src="assets/logo.png" alt="Tibet Snow">
+          <span>Your order</span>
+        </div>
+        <div class="sum-item">
+          <div class="sum-vis"><img src="assets/box-front.jpg" alt=""></div>
+          <div class="sum-item-txt"><b id="sumLabel">Single jar</b><small><span id="sumQty">1</span> × <span id="sumUnit">Rs. 230</span></small></div>
+          <span id="sumLine">Rs. 230</span>
+        </div>
+        <dl class="sum-rows">
+          <div><dt>Subtotal</dt><dd id="sumSub">Rs. 230</dd></div>
+          <div><dt>Delivery</dt><dd id="sumShip">Rs. 150</dd></div>
+          <p class="ship-hint" id="shipHint">Free delivery on orders over Rs. 999.</p>
+          <div class="sum-total"><dt>Total</dt><dd class="js-total" id="sumTotal">Rs. 380</dd></div>
+        </dl>
+        <button type="submit" form="orderForm" class="btn btn-red btn-block">Place order</button>
+        <p class="sum-fine">Cash on delivery · 3–5 working days</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- confirmation -->
+<div class="confirm" id="confirm" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cfTitle">
+  <div class="cf-card">
+    <div class="cf-burst" aria-hidden="true">
+      <svg class="cf-s s1"><use href="#star"/></svg><svg class="cf-s s2"><use href="#sparkle"/></svg><svg class="cf-s s3"><use href="#star"/></svg>
+      <svg class="cf-s s4"><use href="#sparkle"/></svg><svg class="cf-s s5"><use href="#star"/></svg>
+    </div>
+    <div class="cf-box"><img src="assets/box-front.jpg" alt=""></div>
+    <p class="label">Order <span id="cfNo">TS-56-0000</span></p>
+    <h2 id="cfTitle">Shukriya, <span id="cfName">friend</span>!</h2>
+    <p class="cf-lede"><span id="cfPack">Single jar</span> for <span id="cfCity">Karachi</span>, <strong id="cfTotal">Rs. 380</strong> cash on delivery.</p>
+    <p class="cf-demo">This was a concept demo, so no jar is actually on its way, and nothing you typed was saved or sent.</p>
+    <div class="cf-actions">
+      <a href="index.html" class="btn btn-navy">Back to Tibet Snow</a>
+      <button type="button" class="btn btn-navy-line" id="cfAgain">Place another</button>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap foot-top">
+    <div>
+      <p class="foot-big">Bharosa<br>har daur ka.</p>
+      <p class="foot-ur" lang="ur" dir="rtl">بھروسہ ہر دور کا</p>
+    </div>
+    <figure class="foot-palace"><img src="assets/palace.jpg" alt="Illustration of a palace beneath snow mountains, from the Tibet Snow label"></figure>
+  </div>
+  <div class="wrap foot-cols">
+    <div><h4>Tibet Snow</h4><p>Perfumed skin cream, 60 ml.<br>Made in Pakistan since 1956.</p></div>
+    <div><h4>Kohinoor Chemical Co. (Pvt) Ltd.</h4><p>Karachi, Pakistan</p></div>
+    <div><h4>Explore</h4><p><a href="product.html">The cream</a><br><a href="order.html">Order now</a><br><a href="index.html#legacy">Since 1956</a><br><a href="index.html#box">The box</a></p></div>
+  </div>
+  <div class="foot-land" aria-hidden="true">
+    <img class="fl-trees" src="assets/trees-green.png" alt="">
+    <img class="fl-mtn" src="assets/mountain-indigo.png" alt="">
+  </div>
+  <div class="foot-credit">
+    <p>Brand revival concept by Maryam Javed · Communication Design III</p>
+    <p>A student project. Not an official Tibet Snow or Kohinoor Chemical Co. website.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
